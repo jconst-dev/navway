@@ -133,7 +133,7 @@ The supported local setup uses Docker Compose.
 ### Start the development app
 
 ```sh
-git clone https://github.com/jconst-dev/tcc-app.git
+git clone https://github.com/jconst-dev/navway.git
 cd tcc-app
 
 # On Linux, match the container's bind-mount user to your host user.
